@@ -4,6 +4,8 @@ import { KantoRegion} from './kanto-region/kanto-region.component';
 import { JohtoRegion} from './johto-region/johto-region.component';
 import { NavComponent} from './nav/nav.component';
 import { HoennRegion} from './hoenn-region/hoenn-region.component';
+import { PokemartComponent } from './pokemart/pokemart.component';
+import { CartComponent } from './cart/cart.component';
 
 
 export const routes: Routes = [
@@ -12,5 +14,8 @@ export const routes: Routes = [
   { path: 'kanto', component: KantoRegion},
   { path: 'johto', component: JohtoRegion},
   {path: 'hoenn', component: HoennRegion},
-  {path: 'nav', component: NavComponent}
+  {path: 'nav', component: NavComponent},
+  {path: 'pokemart', component: PokemartComponent},
+  {path: 'cart', component: CartComponent}
+
 ];

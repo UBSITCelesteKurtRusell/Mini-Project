@@ -1,13 +1,17 @@
-import { Component,inject} from '@angular/core';
-import { HoennServiceService } from '../hoenn-service.service';
-
+import { Component, inject } from '@angular/core';
+import { favPokemonService } from '../favpokemon.service';
 
 @Component({
-  selector: 'app-hoenn-region',
+  selector: 'app-hoenn',
+  standalone: true,
   imports: [],
   templateUrl: './hoenn-region.component.html',
   styleUrl: './hoenn-region.component.css'
 })
 export class HoennRegion {
- hoennService = inject(HoennServiceService);
+
+  favpokemonService = inject(favPokemonService);
+
+  trainers = this.favpokemonService.hoenn.asReadonly();
+
 }

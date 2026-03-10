@@ -1,16 +1,17 @@
-import { Component,inject } from '@angular/core';
-
-import { KantoServiceService } from '../kanto-service.service';
-
+import { Component, inject } from '@angular/core';
+import { favPokemonService } from '../favpokemon.service';
 
 @Component({
   selector: 'app-kanto',
   standalone: true,
   imports: [],
-  templateUrl: `./kanto-region.component.html`,
-  styleUrl:`./kanto-region.component.css`
+  templateUrl: './kanto-region.component.html',
+  styleUrl: './kanto-region.component.css'
 })
 export class KantoRegion {
-  kantoService = inject(KantoServiceService);
-  
+
+  favpokemonService = inject(favPokemonService);
+
+  trainers = this.favpokemonService.kanto.asReadonly();
+
 }

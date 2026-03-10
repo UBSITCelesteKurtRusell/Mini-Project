@@ -1,0 +1,7 @@
+<h1>Your Cart</h1>
+
+@for(item of service.cart(); track item.name){
+
+<p>{{item.name}} - {{item.price}}</p>
+
+}

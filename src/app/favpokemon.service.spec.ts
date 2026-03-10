@@ -1,13 +1,13 @@
 import { TestBed } from '@angular/core/testing';
 
-import { KantoServiceService } from './kanto-service.service';
+import { FavpokemonService } from './favpokemon.service';
 
-describe('KantoServiceService', () => {
-  let service: KantoServiceService;
+describe('FavpokemonService', () => {
+  let service: FavpokemonService;
 
   beforeEach(() => {
     TestBed.configureTestingModule({});
-    service = TestBed.inject(KantoServiceService);
+    service = TestBed.inject(FavpokemonService);
   });
 
   it('should be created', () => {

@@ -1,29 +1,21 @@
-
 <div class="container">
-    <h1>My 6 favorite pokemon in Hoenn</h1>
-    @for(trainer of hoennService.trainers(); track trainer.name){
-        <div class="trainer-card">
-            <h2>Trainer: {{trainer.name}} </h2>
-            <h3>Leader badge: {{trainer.leaderBadge}} </h3>
-            <h3>Town: {{trainer.town}} </h3>
-            <h3>Specialty: {{trainer.Specialty}} </h3>
-           
-            <ul>
-                
-                <h3>Team:</h3>
-                @for(pokemon of trainer.team; track $index){
-            <!-- name: 'Roxanne',
-      leaderBadge:'Stone Badge',
-      team:['Pikachu','Charizard'],
-      town: 'Rustboro City',
-      Specialty:'Rock'-->
-      
-            <li>
-                <strong> {{pokemon}} </strong>  
-            </li>
-                
-                }
-                </ul>
-        </div>
-    }
+
+<h1>My 6 Favorite Pokemon in Johto</h1>
+
+@for(pokemon of trainers(); track pokemon.name){
+
+<div class="pokemon-card">
+
+<h2>{{pokemon.name}}</h2>
+
+<h3>Type: {{pokemon.type}}</h3>
+
+<h3>Held Item: {{pokemon.item}}</h3>
+
+<p>{{pokemon.description}}</p>
+
+</div>
+
+}
+
 </div>
