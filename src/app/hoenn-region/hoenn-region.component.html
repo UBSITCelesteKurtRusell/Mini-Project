@@ -7,6 +7,11 @@
 <div class="pokemon-card">
 
 <h2>{{pokemon.name}}</h2>
+<div class="pokemon-image">
+                     
+<img [src]="'https://projectpokemon.org/images/normal-sprite/' + pokemon.name.toLowerCase() + '.gif'" [alt]="pokemon.name">
+                
+</div>
 
 <h3>Type: {{pokemon.type}}</h3>
 

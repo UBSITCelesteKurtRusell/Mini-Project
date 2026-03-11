@@ -1,13 +1,15 @@
-<h1>Pokemart</h1>
 
+<h1>Pokemart</h1>
+<div class="container">
+    
 @for(item of service.pokemart(); track item.name){
 
-<div>
+<div class= "items">
 
 {{item.name}} - {{item.price}}
 
 <button (click)="service.addToCart(item)">Add to Cart</button>
 
-</div>
-
+    </div>
 }
+</div>

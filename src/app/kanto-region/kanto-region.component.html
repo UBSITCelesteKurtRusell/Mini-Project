@@ -8,14 +8,20 @@
 
 <h2>{{pokemon.name}}</h2>
 
+<div class="pokemon-image">
+                     
+<img [src]="'https://projectpokemon.org/images/normal-sprite/' + pokemon.name.toLowerCase() + '.gif'" [alt]="pokemon.name">
+                
+</div>
+
 <h3>Type: {{pokemon.type}}</h3>
 
 <h3>Held Item: {{pokemon.item}}</h3>
 
 <p>{{pokemon.description}}</p>
 
-</div>
+    </div>
 
 }
 
-</div>
+ </div>

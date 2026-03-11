@@ -1,7 +1,12 @@
 <h1>Your Cart</h1>
-
-@for(item of service.cart(); track item.name){
-
+<div class="container">
+@for(item of service.cart(); track item.name; let i = $index){
+<div class="items">
 <p>{{item.name}} - {{item.price}}</p>
-
+<button (click)="service.removeFromCart(i)"> Remove</button>
+</div>
 }
+</div>
+
+<button class="checkout-btn">Checkout</button>
+

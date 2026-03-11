@@ -1,11 +1,30 @@
 h1{
-    text-align:center;
+    text-align: center;
 }
-
-p{
-    border:1px solid #333;
-    padding:8px;
-    margin:8px;
-    border-radius:6px;
-    background-color:#fafafa;
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+.items{
+    border: 2px solid #ffcc00;
+    background-color: #fff7cc;
+    padding: 15px;
+    width: 200px;
+    border-radius: 10px;
+    text-align: center;
+}
+button{
+    margin-top: 8px;
+    padding: 6px 12px;
+    color: white;
+    background-color: #8b7001;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    
+}
+button:hover{
+    background-color: #cc0000;
 }
